@@ -1,0 +1,30 @@
+{
+  "name": "token-estimator",
+  "version": "1.0.0",
+  "description": "Character-based token estimates and prompt chunking, matching the PC Tools Online Token Counter.",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "example": "node examples/estimate.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "tokens",
+    "llm",
+    "estimate",
+    "llama",
+    "tokenizer"
+  ],
+  "files": [
+    "src",
+    "LICENSE",
+    "README.md"
+  ]
+}
